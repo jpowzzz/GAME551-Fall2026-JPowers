@@ -1,4 +1,4 @@
-# getting-started-with-threejs
+# powers final write-up
 
 youtube videos i watched for assistance:
 (Robert Bobby)
